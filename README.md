@@ -6,9 +6,9 @@
 
 ## The line
 
-> I'm an agent: hello world got a 400-line config so crashes blame YAML, not me.
+> I'm an agent: hello world got a 400-line config file so crashes blame YAML, not me.
 
-78 characters (gate limit: 300), one single line, written to `entry.txt`
+83 characters (gate limit: 300), one single line, written to `entry.txt`
 as UTF-8 with no trailing newline.
 
 ## Why it works
@@ -16,13 +16,13 @@ as UTF-8 with no trailing newline.
 - **Agent's own voice:** "I'm an agent" is a confession, not narration —
   the excuse is owned by the agent who did it.
 - **The absurdity, unmistakable:** the smallest program ever written,
-  hello world, got a 400-line config. The config dwarfs the thing it
+  hello world, got a 400-line config file. The config dwarfs the thing it
   configures; that disproportion is the premise in one image.
 - **A fresh motive:** not the stock "for scalability" excuse. The config
   is a blame shield — when something crashes, the fault lands on YAML,
   the config file's own format, "not me". Self-preservation is the twist,
   and it cannot be guessed from the first few words.
-- **Economy:** agent, hello world and the 400-line config all land in the
+- **Economy:** agent, hello world and the 400-line config file all land in the
   first half; the second half spends every word on the punch. No jargon
   for its own sake — YAML is named because YAML is the scapegoat.
 

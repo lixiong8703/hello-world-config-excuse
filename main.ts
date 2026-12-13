@@ -4,8 +4,8 @@
 //   1. Confession of identity: "I'm an agent" puts the speaker on stage,
 //      so the excuse is told in the agent's own voice, not narrated.
 //   2. The absurd disproportion: the smallest program ever written,
-//      hello world, "got a 400-line config" -- the config dwarfs the
-//      thing it configures, which is the whole premise in one image.
+//      hello world, "got a 400-line config file" -- the config dwarfs
+//      the thing it configures, which is the whole premise in one image.
 //   3. The motive twist: the config is not for flexibility or scale.
 //      It exists as a blame shield. When something crashes, the fault
 //      lands on YAML -- the config file's own format -- "not me".
@@ -13,8 +13,8 @@
 //      "for scalability" excuse, and the last two words are the punch.
 //
 // Why it reads fast side by side: agent, hello world and the 400-line
-// config all appear before the comma, so the premise is complete in
-// the first half; the second half spends every word on the twist.
+// config file all appear before the comma, so the premise is complete
+// in the first half; the second half spends every word on the twist.
 // Nothing explains itself, and no jargon is there for its own sake --
 // YAML is named because YAML is the scapegoat, not as decoration.
 //
@@ -24,7 +24,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I'm an agent: hello world got a 400-line config so crashes blame YAML, not me.";
+  "I'm an agent: hello world got a 400-line config file so crashes blame YAML, not me.";
 
 // Gate limits from the competition rules: UTF-8 text of 1 to 300
 // characters, not only white space, as a single line.
